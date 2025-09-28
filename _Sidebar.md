@@ -20,7 +20,7 @@
   </section>
 
   <section aria-labelledby="materiales">
-    <h3 id="materiales">Materiales y recursos (USA)</h3>
+    ### <h3 id="materiales">Materiales y recursos (USA)</h3>
     <ul>
       <li>MSDS/SDS de R-410A (fabricante).</li>
       <li>Guía de seguridad para refrigerantes de alta presión (EPA/ OSHA).</li>
@@ -29,19 +29,19 @@
   </section>
 
   <section aria-labelledby="evaluacion">
-    <h3 id="evaluacion">Evaluación</h3>
+  ###   <h3 id="evaluacion">Evaluación</h3>
     <p>Cuestionario corto (5 preguntas) al final de la lección.</p>
     <a href="evaluaciones/Quiz_Semana1.html">Ver Quiz</a>
   </section>
 
-  <section aria-labelledby="seguridad">
-    <h3 id="seguridad">Notas de seguridad</h3>
+  <section aria-labelledby="Seguridad">
+   ###  <h3 id="Seguridad">Notas de seguridad</h3>
     <p>Evitar inhalación de vapores; usar equipo de respiración si exposición probable; evitar contacto con líquidos.</p>
   </section>
 </article>
 
 <aside aria-label="Recursos relacionados">
-  <h4>Recursos rápidos</h4>
+ ###  <h4>Recursos rápidos</h4>
   <ul>
     <li><a href="docs/Guia_USA_EPA_OSHA.html">Guía EPA/ OSHA</a></li>
     <li><a href="simulaciones/PT_Curva.html">Simulación de Curvas P-T</a></li>
